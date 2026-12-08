@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "tickers": [
     "MMM",
     "AOS",
@@ -8,7 +8,6 @@
     "ACN",
     "ADBE",
     "AMD",
-    "AES",
     "AFL",
     "A",
     "APD",
@@ -63,7 +62,6 @@
     "BDX",
     "BRK-B",
     "BBY",
-    "TECH",
     "BIIB",
     "BLK",
     "BX",
@@ -395,6 +393,7 @@
     "RMD",
     "RVTY",
     "HOOD",
+    "RKT",
     "ROK",
     "ROL",
     "ROP",
@@ -409,6 +408,7 @@
     "STX",
     "SRE",
     "NOW",
+    "SN",
     "SHW",
     "SPG",
     "SKYD",
